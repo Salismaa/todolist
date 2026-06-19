@@ -2,7 +2,7 @@
 
 A cute, minimal, and fully functional to-do list web app with local storage persistence 💖
 
-![My List Preview](Screenshot 2026-06-19 213921.png)
+![My List Preview](Screenshot.png)
 
 Live Demo: [salismaa.github.io](https://salismaa.github.io) (or link to your actual todolist page)
 
